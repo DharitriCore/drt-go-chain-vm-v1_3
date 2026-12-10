@@ -1,0 +1,24 @@
+{
+    "name": "genesis activate",
+    "steps": [
+        {
+            "step": "scCall",
+            "txId": "activate-genesis-1",
+            "tx": {
+                "from": "''node_address__________________s1",
+                "to": "sc:delegation",
+                "function": "activateGenesis",
+                "arguments": [],
+                "gasLimit": "100,000,000",
+                "gasPrice": "0"
+            },
+            "expect": {
+                "out": [],
+                "status": "",
+                "logs": "*",
+                "gas": "*",
+                "refund": "*"
+            }
+        }
+    ]
+}

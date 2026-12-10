@@ -1,0 +1,31 @@
+{
+    "name": "unBondNodes",
+    "steps": [
+        {
+            "step": "setState",
+            "comment": "block nonce for unbond, just in time",
+            "currentBlockInfo": {
+                "blockNonce": "521111"
+            }
+        },
+        {
+            "step": "scCall",
+            "txId": "15-unBondAllAvailable",
+            "tx": {
+                "from": "''node_address__________________s1",
+                "to": "sc:delegation",
+                "function": "unBondAllAvailable",
+                "arguments": [],
+                "gasLimit": "100,000,000",
+                "gasPrice": "0"
+            },
+            "expect": {
+                "out": [],
+                "status": "",
+                "logs": "*",
+                "gas": "*",
+                "refund": "*"
+            }
+        }
+    ]
+}
