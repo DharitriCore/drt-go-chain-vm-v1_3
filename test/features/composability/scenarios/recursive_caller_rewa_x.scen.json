@@ -42,7 +42,7 @@
                 "gasPrice": "0"
             },
             "expect": {
-                "out": ["*", "*"],
+                "out": [],
                 "status": "*",
                 "message": "*",
                 "logs": "*",
